@@ -41,10 +41,8 @@ export function SpotifyPopular({
 
           <View style={styles.streamsContainer}>
             <ThemedText>
-              {isExplicit ? (
+              {isExplicit && (
                 <MaterialIcons name="explicit" size={20} color="gray" />
-              ) : (
-                ""
               )}
             </ThemedText>
             <ThemedText style={{ color: "gray" }}>{streams}</ThemedText>
@@ -67,7 +65,7 @@ const styles = StyleSheet.create({
   infos: {
     flexDirection: "row",
     width: "80%",
-    gap: 12
+    gap: 12,
   },
 
   stats: {
@@ -87,6 +85,6 @@ const styles = StyleSheet.create({
     width: 50,
     height: 50,
     backgroundColor: "#0553",
-    borderRadius: 4
+    borderRadius: 4,
   },
 });

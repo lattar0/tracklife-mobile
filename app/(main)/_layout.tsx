@@ -1,11 +1,11 @@
-import { Stack } from 'expo-router';
-import { StyleSheet, View } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
-import { StatusBar } from 'expo-status-bar';
+import { Stack } from "expo-router";
+import { StyleSheet, View } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
+import { StatusBar } from "expo-status-bar";
 
-import { theme } from '../../constants/theme';
-import { Footer } from '../../components/Footer';
-import { Header } from '../../components/Header';
+import { theme } from "../../constants/theme";
+import { Footer } from "../../components/Footer";
+import { Header } from "../../components/Header";
 
 export default function RootLayout() {
   return (
@@ -14,12 +14,18 @@ export default function RootLayout() {
       <SafeAreaView style={styles.safeArea}>
         <Header />
 
-        <Stack screenOptions={{ headerShown: false, contentStyle: styles.body, animation: 'default' }} />
+        <Stack
+          screenOptions={{
+            headerShown: false,
+            contentStyle: styles.body,
+            animation: "default",
+          }}
+        />
 
         <Footer />
       </SafeAreaView>
     </View>
-  )
+  );
 }
 
 const styles = StyleSheet.create({
@@ -29,10 +35,10 @@ const styles = StyleSheet.create({
   },
 
   safeArea: {
-    flex: 1
+    flex: 1,
   },
 
   body: {
     backgroundColor: theme.colors.background,
-  }
+  },
 });

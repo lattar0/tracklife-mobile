@@ -93,7 +93,6 @@ export default function Spotify() {
           position={1}
           streams={streamsFormatted}
           text="Sexo"
-          isExplicit
         />
 
         <SpotifyPopular
